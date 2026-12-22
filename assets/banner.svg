@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-label="Omar Krarti, AI and Data Engineer in training, Paris">
+  <rect width="1200" height="260" rx="14" fill="#10242b"/>
+  <g fill="none" stroke-linecap="round" stroke-width="3">
+    <path d="M700 214 C800 210 850 150 930 112 S1070 62 1150 56" stroke="#2fb5a0"/>
+    <path d="M700 214 C820 212 890 176 960 138 S1080 76 1150 56" stroke="#e8743b"/>
+    <path d="M700 214 L1150 56" stroke="#7f9aa3" stroke-width="2" stroke-dasharray="2 9"/>
+  </g>
+  <g font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif">
+    <text x="56" y="122" font-size="60" font-weight="700" fill="#ffffff">Omar Krarti</text>
+    <text x="58" y="168" font-size="25" fill="#c9d8dc">AI &amp; Data Engineer in training</text>
+    <text x="58" y="203" font-size="20" fill="#8fb0b8">MSc in Artificial Intelligence, ECE Paris</text>
+  </g>
+</svg>
