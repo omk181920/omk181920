@@ -2,9 +2,9 @@
   <style>
     text{font-family:-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif}
     .line{opacity:0;animation:turn 12s infinite}
-    .l1{opacity:1}
-    .l2{animation-delay:4s}
-    .l3{animation-delay:8s}
+    .l1{opacity:1;animation-delay:-1s}
+    .l2{animation-delay:3s}
+    .l3{animation-delay:7s}
     @keyframes turn{0%{opacity:0}4%,30%{opacity:1}34%,100%{opacity:0}}
     .curve{stroke-dasharray:1;animation:draw 3s ease-out both}
     .c2{animation-delay:.5s}
