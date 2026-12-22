@@ -19,6 +19,18 @@ I work across the whole data lifecycle: collecting and modelling data, building 
 - 🌱 **Currently learning:** MLOps, Kubernetes and cloud deployment on Azure
 - 💼 **Open to:** opportunities in AI, Data Science and Data Engineering
 
+## From data to production
+
+<p align="center"><img src="assets/pipeline.svg" alt="Where my projects fit: RoboCare Sentinel for data modelling, an ML prediction API for training and deployment, causal ML and uncertainty projects for evaluation, and event-driven ML on Azure for monitoring" width="100%"/></p>
+
+<p align="center">
+  <a href="https://github.com/GemimaOndele/DSCC-Azure-Event-Driven-ML"><img src="https://img.shields.io/badge/Cloud%20%26%20MLOps-10242B?style=for-the-badge" alt="Cloud and MLOps project"/></a>
+  <a href="https://github.com/GemimaOndele/Causal-AI-and-Causal-Machine-Learning-Project"><img src="https://img.shields.io/badge/Causal%20ML-1F7A6D?style=for-the-badge" alt="Causal ML project"/></a>
+  <a href="https://github.com/GemimaOndele/Probabilistic-ML-and-Uncertainty-Quantification-Project."><img src="https://img.shields.io/badge/Uncertainty-B8501F?style=for-the-badge" alt="Uncertainty project"/></a>
+  <a href="https://github.com/GemimaOndele/Generative-ai-and-diffusion-models-project"><img src="https://img.shields.io/badge/Healthcare%20data-2B6777?style=for-the-badge" alt="Healthcare data project"/></a>
+  <a href="https://github.com/GemimaOndele/Reinforcement-Learning-Project"><img src="https://img.shields.io/badge/Reinforcement%20learning-4A5B63?style=for-the-badge" alt="Reinforcement learning project"/></a>
+</p>
+
 ## Team projects
 
 Built with fellow students during the MSc at ECE Paris. The code lives in the team repositories on [@GemimaOndele](https://github.com/GemimaOndele)'s account; each card says what I worked on.
@@ -74,36 +86,7 @@ These repositories are private for now.
 
 ## Tech stack
 
-**Languages & data**<br/>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat&logo=mathworks&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-
-**Data science & machine learning**<br/>
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-
-**Deployment & MLOps**<br/>
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-
-**Web & tools**<br/>
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+<p align="center"><img src="assets/stack.svg" alt="Languages and data: Python, SQL, Oracle, MATLAB, Jupyter; Machine learning: pandas, NumPy, scikit-learn, TensorFlow, Seaborn, Streamlit; Deployment and MLOps: FastAPI, Docker, Kubernetes, Azure, GitHub Actions, Redis; Web and tools: HTML5, CSS3, PHP, Vercel, Git, Figma" width="100%"/></p>
 
 ---
 
